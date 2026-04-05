@@ -26,7 +26,8 @@ const COLD_FOAM = [
 	"Vanilla", 
 	"Ube", 
 	"Maple Cinnamon", 
-	"Caramel"
+	"Caramel", 
+	"Sweet Cream"
 ];
 const MILK = ["oat", "2%", "whole"];
 
