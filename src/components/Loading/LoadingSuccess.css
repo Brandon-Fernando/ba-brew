@@ -1,0 +1,17 @@
+
+.success{
+    width: 6rem;
+    height: 6rem;
+    background-color: #EADDCA;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: #CA5050;
+}
+
+.success.dark{
+    background-color: #CA5050;
+    color: #EADDCA;
+}

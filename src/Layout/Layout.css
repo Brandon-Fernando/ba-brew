@@ -1,0 +1,11 @@
+.app-container {
+    display: flex;
+    width: 100%;
+  }
+  
+  /* Content takes remaining space */
+  .content {
+    flex: 1;
+    overflow: auto;
+    min-height: 100dvh;
+  }

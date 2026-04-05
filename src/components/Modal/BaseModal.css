@@ -1,0 +1,73 @@
+.backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 900;
+}
+
+.modal-container {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: calc(80dvh + env(safe-area-inset-bottom));
+    padding-bottom: env(safe-area-inset-bottom);
+    background-color: #CA5050;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    z-index: 901;
+    display: flex;
+    flex-direction: column;
+    /* overflow: hidden; */
+}
+
+.modal-header{
+    position: absolute;
+    width: 100%;
+    padding: 2rem 2rem 2.5rem 2rem;
+    /* position: relative; */
+    background: linear-gradient(
+        to bottom,
+        rgba(202, 80, 80), 
+        rgba(202, 80, 80), 
+        rgba(202, 80, 80), 
+        rgba(202, 80, 80), 
+        rgba(202, 80, 80), 
+        transparent
+    );
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    box-sizing: border-box;
+}
+
+.modal-header i{
+    color: #EADDCA;
+}
+
+.modal-header span{
+    font-family: "oswald-bold";
+    color: #EADDCA;
+    text-transform: uppercase;
+    padding-left: 0.5rem;
+}
+
+.modal-header img{
+    width: 230px;
+    height: 230px;
+    position: absolute;
+    right: -2rem;
+    top: -8rem;
+}
+
+.modal-body{
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.modal-body::-webkit-scrollbar {
+    display: none; /* Chrome, Safari */
+  }
+

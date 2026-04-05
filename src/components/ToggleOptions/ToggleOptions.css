@@ -1,0 +1,46 @@
+.toggle-options-container{
+    width: 100%;
+    height: 2.5rem;
+    border-radius: 10px;
+    background-color: #EADDCA;
+    display: flex;
+    /* position: relative; */
+    /* overflow: hidden; */
+    font-family: "oswald-bold";
+    border: 4px solid #CA5050;
+    border-radius: 50px;
+    text-transform: uppercase;
+    padding: 9px;
+    /* box-sizing: border-box; */
+}
+
+.toggle-content{
+    display: flex;
+    position: relative;
+    width: 100%;
+}
+
+.option-slider{
+    position: absolute;
+    background-color: #CA5050;
+    height: 100%;
+    border-radius: 50px;
+    /* box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.235); */
+}
+
+.option-card{
+    height: 100%;
+    border-radius: 10px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    z-index: 1;
+    transition: color 0.25s ease;
+    color: #CA5050;
+}
+
+.option-card.active{
+    color: #EADDCA;
+}

@@ -1,0 +1,38 @@
+.modal-center-container{
+    position: fixed;
+    inset: 0;
+    z-index: 901;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.save-modal-container{
+    height: 15rem;
+    width: 15rem;
+    background-color: #EADDCA;
+    z-index: 102;
+    border-radius: 20px;
+    padding: 1rem;
+    position: relative;
+    box-shadow: 0px 2px 3px rgba(0, 0, 0, 0.235);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: space-between; */
+}
+
+.x{
+    color: #CA5050;
+    position: absolute;
+    right: 1rem;
+    font-size: 0.9rem;
+}
+
+.backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 900;
+}

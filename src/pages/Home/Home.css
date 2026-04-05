@@ -1,0 +1,23 @@
+.home-container{
+    width: 100%;
+    height: 100dvh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 0;
+    /* gap: 1rem; */
+    /* justify-content: center; */
+    text-transform: uppercase;
+}
+
+.title{
+    font-family: "oswald-bold";
+    color: #CA5050;
+    margin-top: 1rem;
+    margin-bottom: 4rem;
+}
+
+.carousel{
+    width: 100%;
+}
